@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>남해군 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 남해군 생활정보</title>
+<meta name="description" content="남해군 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지와 예매처를 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/namhae/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="남해군 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 남해군 생활정보">
+<meta property="og:description" content="남해군 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지와 예매처를 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta property="og:url" content="https://seosan-info.github.io/namhae/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+/* 자료 표는 좁은 화면에서 칸이 눌리지 않도록 최소 폭을 주고, 넘치면 scrollwrap 안에서 가로로 넘긴다 */
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+.scrollwrap>table{min-width:560px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+td.cell.num,td.cell.nw{white-space:nowrap}
+td.cell.w{white-space:normal;overflow-wrap:anywhere;min-width:150px}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "남해군 생활정보", "item": "https://seosan-info.github.io/namhae/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/namhae/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/namhae/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 남해군 생활정보 열기</a>
+<p class="site">남해군 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>남해군 버스노선표 — 시내버스·시외버스 시간표</h1>
+<p class="lead">남해군에서 타는 시내버스 노선과 시외·고속버스 노선입니다. 시내버스는 노선·기점·종점과 첫차·막차를, 시외·고속·기차는 행선지·소요 시간·예매처와 확인된 출발 시각을 표로 정리했습니다.</p>
+<p class="stamp">자료 기준 2026-12-13 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>터미널 안내</h2>
+<p class="desc">남해공용터미널(시외·고속) — 경상남도 남해군 남해읍 남해대로 2835(북변리 316-3) · 남해터미널 055-863-5050 · 남해에는 기차역이 없어 가까운 기차역은 진주역(코레일 1544-7788) · 2026. 12. 13.</p>
+<h2>시외·고속·공항·기차 노선</h2>
+<p class="note">동탄역·병점역·수원역·수원터미널에서 출발하는 노선입니다. 요금과 출발 시각은 좌석 등급·운행일마다 달라 표에는 &quot;예매처 확인&quot;으로 적었습니다. 예매 링크에서 날짜와 시간을 골라 실제 요금·시각을 확인하세요.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>행선지</th><th>구분</th><th>소요</th><th>요금</th><th>출발 시각</th><th>예매</th><th>비고</th></tr></thead><tbody>
+<tr><td class="cell nw">서울남부터미널</td><td class="cell nw">시외</td><td class="cell nw">약 4시간 43분~5시간 7분</td><td class="cell w">42,000원(우등)~54,600원(프리미엄)</td><td class="cell w">06:00 · 07:00 · 08:00 · 10:00 · 13:00 · 16:00 · 18:00</td><td class="cell nw"><a href="https://www.bustago.or.kr/newweb/kr/ticket/ticket.do" target="_blank" rel="nofollow noopener">버스타고 예매</a></td><td class="cell w">하루 7회 · 07:00·13:00은 프리미엄, 나머지는 우등 · 진교 경유 · 막차 18:00</td></tr>
+<tr><td class="cell nw">부산서부(사상)</td><td class="cell nw">시외</td><td class="cell nw">약 2시간 15분</td><td class="cell w">15,600원(일반)·20,300원(우등)</td><td class="cell w">06:20 · 07:20 · 08:25 · 09:30 · 10:40 · 12:50 · 14:05 · 15:10 · 16:30 · 18:20 · 19:20</td><td class="cell nw"><a href="https://www.bustago.or.kr/newweb/kr/ticket/ticket.do" target="_blank" rel="nofollow noopener">버스타고 예매</a></td><td class="cell w">하루 11회 · 07:20·14:05는 우등 · 진주·하동 노량 경유 · 막차 19:20</td></tr>
+<tr><td class="cell nw">진주</td><td class="cell nw">시외</td><td class="cell nw">약 1시간</td><td class="cell nw">7,800원</td><td class="cell w">06:30 · 07:00 · 07:40 · 08:05 · 08:40 · 09:20 · 10:00 · 11:15 · 12:10 · 12:45 · 13:30 · 14:20 · 15:20 · 16:10 · 17:10 · 18:15 · 20:00</td><td class="cell nw"><a href="https://www.bustago.or.kr/newweb/kr/ticket/ticket.do" target="_blank" rel="nofollow noopener">버스타고 예매</a></td><td class="cell w">하루 17회 · 차면·하동 노량·진교 경유 · 막차 20:00 · 진주에서 KTX·ITX 환승</td></tr>
+<tr><td class="cell nw">대전복합터미널</td><td class="cell nw">시외</td><td class="cell nw">약 2시간 44분</td><td class="cell nw">27,700원(우준)</td><td class="cell nw">08:00 · 16:00</td><td class="cell nw"><a href="https://www.bustago.or.kr/newweb/kr/ticket/ticket.do" target="_blank" rel="nofollow noopener">버스타고 예매</a></td><td class="cell w">하루 2회(우등) · 막차 16:00 · 08:00편은 서울남부까지 이어집니다</td></tr>
+<tr><td class="cell nw">창원·마산</td><td class="cell nw">시외</td><td class="cell nw">약 2시간</td><td class="cell w">마산 11,100원 · 창원 12,200원</td><td class="cell w">06:40 · 09:35 · 12:55 · 16:25 · 19:00</td><td class="cell nw"><a href="https://www.bustago.or.kr/newweb/kr/ticket/ticket.do" target="_blank" rel="nofollow noopener">버스타고 예매</a></td><td class="cell w">하루 5회 · 도마·차면·하동·곤양 경유 · 막차 19:00</td></tr>
+<tr><td class="cell nw">진교(하동)</td><td class="cell nw">시외</td><td class="cell nw">약 27분</td><td class="cell nw">4,200원</td><td class="cell w">06:20 · 08:40 · 13:30 · 16:30 · 20:00</td><td class="cell nw"><a href="https://www.bustago.or.kr/newweb/kr/ticket/ticket.do" target="_blank" rel="nofollow noopener">버스타고 예매</a></td><td class="cell w">하루 여러 차례(대표 시각만 표시) · 하동 진교터미널 · 4,200원</td></tr>
+</tbody></table></div>
+<h2>시내버스 노선</h2>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>기점</th><th>경유</th><th>종점</th><th>배차</th></tr></thead><tbody>
+<tr><td class="cell nw">010</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">011</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">012</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">013</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">014</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">015</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">020</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">030</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">040</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">050</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">060</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">1</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">101</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">102</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">201</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">202</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">203</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">204</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">301</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">302</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">303</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">304</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">305</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">306</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">401</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">402</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">403</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">404</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">405</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">406</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">407</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">408</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">500</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">501</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">502</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">503</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">504</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">601</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">602</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">603</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">700</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">701</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">801</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">802</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">803</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">804</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">805</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+<tr><td class="cell nw">806</td><td class="cell">-</td><td class="cell nw">남해공용터미널</td><td class="cell">-</td><td class="cell">-</td></tr>
+</tbody></table></div>
+<h2>실시간 도착·운행 위치</h2>
+<p class="desc">버스가 지금 어디를 달리는지, 정류장에 몇 분 뒤 도착하는지는 원본 사이트의 <b>버스노선표</b> 탭에서 바로 볼 수 있습니다. 도착 예정 시각은 국토교통부 TAGO 도착정보로, 운행 위치는 카카오맵 버스 화면으로 확인합니다. 위 시내버스 표의 <b>위치</b>를 누르면 그 노선의 카카오맵 버스 화면이 열립니다.</p>
+<p class="links"><a href="https://seosan-info.github.io/namhae/#bus">사이트에서 실시간 도착 보기</a><a href="https://map.kakao.com/?map_type=TYPE_MAP&amp;mode=bus" target="_blank" rel="nofollow noopener">카카오맵 버스</a></p>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/namhae/">🏠 남해군 생활정보</a></li><li><a href="https://seosan-info.github.io/namhae/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/namhae/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/namhae/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/namhae/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/namhae/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/namhae/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/namhae/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/namhae/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/namhae/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/namhae/guide/dong/">🏘️ 동·읍·면별 10곳</a></li>
+</ul>
+<p class="fine">남해군 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
